@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html,
+  body {
+    background-color: #0b0d12;
+    color: #e6e8ee;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  button {
+    cursor: pointer;
+  }
+  /* nicer scrollbars */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #252b38;
+    border-radius: 6px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #323a4b;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium
+           border border-border bg-bg-elev text-text transition-colors
+           hover:bg-bg-hi hover:border-border-hi
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium
+           border border-accent bg-accent text-white transition-colors
+           hover:bg-accent-hi hover:border-accent-hi
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md px-2 py-1 text-sm
+           text-text-muted hover:text-text hover:bg-bg-hi transition-colors
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .input {
+    @apply w-full rounded-md border border-border bg-bg-elev px-3 py-1.5 text-sm
+           placeholder:text-text-dim
+           focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent;
+  }
+  .textarea {
+    @apply input resize-y min-h-[80px];
+  }
+  .card {
+    @apply rounded-md border border-border bg-bg-elev p-3 transition-colors
+           hover:border-border-hi;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-border bg-bg-hi
+           px-2 py-0.5 text-xs text-text-muted;
+  }
+}

@@ -1,0 +1,12 @@
+# Project data lives here
+#
+# Each project is stored as its own JSON file, e.g.:
+#   data/projects/abc123xyz.json
+#
+# Because each project is self-contained, migrating a project between
+# installations is as simple as copying the JSON file. You can also use
+# the Export/Import buttons in the UI.
+#
+# By default these files ARE tracked in git (handy if you want version
+# history for your project data). Edit .gitignore to exclude them if
+# you'd rather keep them private.
